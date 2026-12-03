@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Space+Grotesk:wght@500;700&display=swap');
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1200px; height: 627px; }
+  .card {
+    position: relative; width: 1200px; height: 627px;
+    background: #0b0b12; overflow: hidden;
+    font-family: 'Space Grotesk', sans-serif; color: #ffffff;
+  }
+  .grid {
+    position: absolute; inset: 0;
+    background-image:
+      linear-gradient(to right, rgba(42,46,61,0.5) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(42,46,61,0.5) 1px, transparent 1px);
+    background-size: 100px 100px;
+  }
+  .glow {
+    position: absolute; right: -200px; bottom: -320px;
+    width: 820px; height: 820px; border-radius: 50%;
+    background: radial-gradient(circle, rgba(41,198,140,0.14) 0%, rgba(118,62,240,0.10) 45%, rgba(11,11,18,0) 70%);
+  }
+  .headline {
+    position: absolute; left: 84px; top: 50px;
+    font-size: 50px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.1;
+  }
+  .headline .hl { color: #29c68c; }
+  .sub {
+    position: absolute; left: 84px; top: 118px;
+    font-family: 'IBM Plex Mono', monospace; font-size: 18px; color: #8b94a5;
+  }
+  svg { position: absolute; left: 0; top: 0; }
+  .gradient-bar {
+    position: absolute; left: 0; right: 0; bottom: 0; height: 6px;
+    background: linear-gradient(90deg, #763EF0 0%, #1FB57A 100%);
+  }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="grid"></div>
+    <div class="glow"></div>
+
+    <div class="headline">Outsource the work, <span class="hl">not the role.</span></div>
+    <div class="sub">who should issue a credential, and who should verify it</div>
+
+    <svg width="1200" height="627" viewBox="0 0 1200 627" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <marker id="am" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+          <path d="M0 0 L10 5 L0 10 Z" fill="#8b94a5"/>
+        </marker>
+        <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+          <path d="M0 0 L10 5 L0 10 Z" fill="#29c68c"/>
+        </marker>
+      </defs>
+
+      <!-- ROW A: the paper habit -->
+      <text x="84" y="196" fill="#f0b352" font-family="'IBM Plex Mono', monospace" font-size="15" font-weight="500" letter-spacing="2.6">THE PAPER HABIT</text>
+
+      <g font-family="'Space Grotesk', sans-serif" font-size="20" font-weight="700" text-anchor="middle">
+        <rect x="84"  y="212" width="176" height="62" rx="10" fill="#1f2331" stroke="#3a3f52" stroke-width="1.5"/>
+        <text x="172" y="250" fill="#ffffff">Registrar</text>
+
+        <rect x="298" y="212" width="176" height="62" rx="10" fill="rgba(240,179,82,0.08)" stroke="#f0b352" stroke-width="2" stroke-dasharray="7 6"/>
+        <text x="386" y="250" fill="#f0b352">Re-certifier</text>
+
+        <rect x="512" y="212" width="176" height="62" rx="10" fill="#1f2331" stroke="#3a3f52" stroke-width="1.5"/>
+        <text x="600" y="250" fill="#ffffff">Holder</text>
+
+        <rect x="726" y="212" width="176" height="62" rx="10" fill="rgba(240,179,82,0.08)" stroke="#f0b352" stroke-width="2" stroke-dasharray="7 6"/>
+        <text x="814" y="250" fill="#f0b352">Intermediary</text>
+
+        <rect x="940" y="212" width="176" height="62" rx="10" fill="#1f2331" stroke="#3a3f52" stroke-width="1.5"/>
+        <text x="1028" y="250" fill="#ffffff">Relying party</text>
+      </g>
+      <g stroke="#8b94a5" stroke-width="2.2" fill="none">
+        <line x1="264" y1="243" x2="292" y2="243" marker-end="url(#am)"/>
+        <line x1="478" y1="243" x2="506" y2="243" marker-end="url(#am)"/>
+        <line x1="692" y1="243" x2="720" y2="243" marker-end="url(#am)"/>
+        <line x1="906" y1="243" x2="934" y2="243" marker-end="url(#am)"/>
+      </g>
+      <g font-family="'IBM Plex Mono', monospace" font-size="14" fill="#f0b352" text-anchor="middle" opacity="0.95">
+        <text x="386" y="298">signs a copy</text>
+        <text x="814" y="298">"trust me, I checked"</text>
+      </g>
+
+      <!-- ROW B: the verifiable model -->
+      <text x="84" y="366" fill="#29c68c" font-family="'IBM Plex Mono', monospace" font-size="15" font-weight="500" letter-spacing="2.6">THE VERIFIABLE MODEL</text>
+
+      <g font-family="'Space Grotesk', sans-serif" font-size="20" font-weight="700" text-anchor="middle">
+        <rect x="84"  y="382" width="176" height="74" rx="10" fill="#1f2331" stroke="#29c68c" stroke-width="2"/>
+        <text x="172" y="414" fill="#ffffff">Registrar</text>
+        <text x="172" y="438" fill="#29c68c" font-family="'IBM Plex Mono', monospace" font-size="14" font-weight="500">is the issuer</text>
+
+        <rect x="512" y="382" width="176" height="74" rx="10" fill="#1f2331" stroke="#3a3f52" stroke-width="1.5"/>
+        <text x="600" y="426" fill="#ffffff">Holder</text>
+
+        <rect x="940" y="382" width="176" height="74" rx="10" fill="#1f2331" stroke="#29c68c" stroke-width="2"/>
+        <text x="1028" y="414" fill="#ffffff">Relying party</text>
+        <text x="1028" y="438" fill="#29c68c" font-family="'IBM Plex Mono', monospace" font-size="14" font-weight="500">is the verifier</text>
+      </g>
+      <g stroke="#29c68c" stroke-width="2.4" fill="none">
+        <line x1="264" y1="419" x2="506" y2="419" marker-end="url(#ag)"/>
+        <line x1="692" y1="419" x2="934" y2="419" marker-end="url(#ag)"/>
+      </g>
+      <g font-family="'IBM Plex Mono', monospace" font-size="14" fill="#8b94a5" text-anchor="middle">
+        <text x="385" y="408">issues the original</text>
+        <text x="813" y="408">presents it</text>
+      </g>
+
+      <!-- payment arc -->
+      <path d="M1028 462 C 1028 548, 172 548, 172 464" fill="none" stroke="#29c68c" stroke-width="2" stroke-dasharray="6 7" opacity="0.85" marker-end="url(#ag)"/>
+      <rect x="318" y="511" width="564" height="34" rx="17" fill="#0b0b12" stroke="#2a2e3d"/>
+      <text x="600" y="533" fill="#29c68c" font-family="'IBM Plex Mono', monospace" font-size="15" text-anchor="middle">the party that needs the data pays the party that maintains it</text>
+    </svg>
+
+    <div class="gradient-bar"></div>
+  </div>
+</body>
+</html>
