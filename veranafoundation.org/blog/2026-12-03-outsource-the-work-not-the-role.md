@@ -8,7 +8,7 @@ authorAvatar: https://2060.io/assets/illustrations/fabrice.jpeg
 authorSocial: https://www.linkedin.com/in/fabricerochette/
 ---
 
-![Diagram titled Outsource the work, not the role. The paper habit: registrar, re-certifier who signs a copy, holder, intermediary who says trust me I checked, relying party. The verifiable model: the registrar is the issuer and issues the original to the holder, who presents it to the relying party, which is the verifier. The party that needs the data pays the party that maintains it](./2026-12-03-outsource-the-work-not-the-role-001.png)
+![Diagram titled Outsource the work, not the role. The paper habit: registrar, re-certifier who signs a copy, holder, intermediary who says trust me I checked, relying party. The verifiable model: the registrar is the issuer and issues the original to the holder, who presents it to the relying party, which is the verifier. The party that needs the data pays the party that maintains it](https://raw.githubusercontent.com/verana-labs/social-posts/main/veranafoundation.org/blog/2026-12-03-outsource-the-work-not-the-role-001.png)
 
 Verifiable credentials were designed to remove intermediaries. Much of the industry is busy putting them back in, at both ends of the exchange. Two patterns keep coming up, and both miss what the technology is for.
 
