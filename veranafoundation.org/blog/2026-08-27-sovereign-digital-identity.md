@@ -8,7 +8,7 @@ authorAvatar: https://2060.io/assets/illustrations/fabrice.jpeg
 authorSocial: https://www.linkedin.com/in/fabricerochette/
 ---
 
-![How do you want to deploy digital identity with verifiable credentials in your country? Two options: in proprietary silos with vendor lock-in, or on a sovereign infrastructure you control](./2026-08-27-sovereign-digital-identity-001.png)
+![How do you want to deploy digital identity with verifiable credentials in your country? Two options: in proprietary silos with vendor lock-in, or on a sovereign infrastructure you control](https://raw.githubusercontent.com/verana-labs/social-posts/main/veranafoundation.org/blog/2026-08-27-sovereign-digital-identity-001.png)
 
 Verifiable credentials are becoming a reality, and more and more governments are adopting them for the digital identity of their citizens and the registries of their businesses. The question that defines everything else is not whether to adopt them, but on what infrastructure to deploy them.
 

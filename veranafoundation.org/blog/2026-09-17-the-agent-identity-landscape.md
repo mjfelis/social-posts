@@ -8,7 +8,7 @@ authorAvatar: https://2060.io/assets/illustrations/ariel.jpeg
 authorSocial: https://www.linkedin.com/in/aogentile/
 ---
 
-![Cover image titled The Agent Identity Landscape: a person seen from behind faces rows of identical faceless AI agents extending their hands, each hanging from marionette strings that vanish into darkness](./2026-09-17-the-agent-identity-landscape-001.png)
+![Cover image titled The Agent Identity Landscape: a person seen from behind faces rows of identical faceless AI agents extending their hands, each hanging from marionette strings that vanish into darkness](https://raw.githubusercontent.com/verana-labs/social-posts/main/veranafoundation.org/blog/2026-09-17-the-agent-identity-landscape-001.png)
 
 Who is this agent? Who operates it? What is it allowed to do? And can you verify all of that without a central platform watching every interaction?
 

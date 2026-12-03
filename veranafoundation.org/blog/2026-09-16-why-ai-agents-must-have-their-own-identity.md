@@ -8,7 +8,7 @@ authorAvatar: https://2060.io/assets/illustrations/ariel.jpeg
 authorSocial: https://www.linkedin.com/in/aogentile/
 ---
 
-![Webinar card: Why AI Agents must have their own identity? Eclipse Foundation Models4Privacy Interest Group, Thursday September 17, 15:00 UTC, on Zoom, free and open to all. Speakers Fabrice Rochette of the Verana Foundation and Ariel Gentile, CTO of 2060](./2026-09-16-why-ai-agents-must-have-their-own-identity-001.png)
+![Webinar card: Why AI Agents must have their own identity? Eclipse Foundation Models4Privacy Interest Group, Thursday September 17, 15:00 UTC, on Zoom, free and open to all. Speakers Fabrice Rochette of the Verana Foundation and Ariel Gentile, CTO of 2060](https://raw.githubusercontent.com/verana-labs/social-posts/main/veranafoundation.org/blog/2026-09-16-why-ai-agents-must-have-their-own-identity-001.png)
 
 The Verana Foundation speaks at the [Eclipse Foundation's Models4Privacy Interest Group](https://models4privacy.org/) webinar on September 17: **Why AI Agents must have their own identity?**
 
